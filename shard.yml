@@ -1,0 +1,10 @@
+name: ara5949
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Climate & Seasons Curator — Task planner by weather forecast (ARA 5949, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5949:
+    main: src/main.cr
