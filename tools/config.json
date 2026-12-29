@@ -1,0 +1,33 @@
+{
+ "n": 5949,
+ "name": "Field Climate & Seasons Curator",
+ "function": "Task planner by weather forecast",
+ "palette": "#9bf6ff",
+ "layout": "rows",
+ "port": 59490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (climate and season tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"42\" r=\"17\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\"/><path d=\"M42 12 v8 M14 42 h8 M22 22 l6 6 M62 22 l-6 6 M58 92 a18 18 0 1 1 4-35 a22 22 0 0 1 40 10 a15 15 0 0 1-6 25 Z\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
